@@ -1,0 +1,19 @@
+{
+  "crop": "tomato",
+  "status": "NO_APROBADO",
+  "strategy": "saved_model",
+  "tflite": "D:/Proyectos/Solanaceas Modelos/ExperimentoB\\B_pool_2026\\resultados_tomato\\tomato_B_float32.tflite",
+  "size_MiB": 24.844,
+  "size_MB": 26.051,
+  "preproc": "mobilenet",
+  "tf_version": "2.16.1",
+  "n_verify": 20,
+  "max_abs_diff": {
+    "mask_out": 0.00020575523376464844,
+    "class_out": 5.125999450683594e-06
+  },
+  "class_agreement_pct": 100.0,
+  "mask_pixel_agreement_pct": 100.0,
+  "pc_median_ms": 42.03,
+  "passed": false
+}
