@@ -1,0 +1,19 @@
+{
+  "crop": "potato",
+  "status": "NO_APROBADO",
+  "strategy": "saved_model",
+  "tflite": "D:/Proyectos/Solanaceas Modelos/ExperimentoB\\B_pool_2026\\resultados_potato\\potato_B_float32.tflite",
+  "size_MiB": 31.209,
+  "size_MB": 32.725,
+  "preproc": "mobilenet",
+  "tf_version": "2.16.1",
+  "n_verify": 20,
+  "max_abs_diff": {
+    "mask_out": 0.9998493194580078,
+    "class_out": 2.8014183044433594e-06
+  },
+  "class_agreement_pct": 100.0,
+  "mask_pixel_agreement_pct": 62.6181,
+  "pc_median_ms": 100.61,
+  "passed": false
+}
