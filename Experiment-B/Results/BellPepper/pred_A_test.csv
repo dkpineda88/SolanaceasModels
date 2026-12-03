@@ -1,0 +1,11 @@
+file,src,true,pred,conf,accepted,p_bacterialspot,p_healthy
+bell_pepper_bacterial_spot_Bing_0056.jpg,Training,bacterialspot,bacterialspot,0.9986,True,0.9986,0.0014
+bell_pepper_bacterial_spot_Bing_0052.jpg,Training,bacterialspot,bacterialspot,0.9982,True,0.9982,0.0018
+bell_pepper_bacterial_spot_Google_0061.jpg,Training,bacterialspot,bacterialspot,1.0,True,1.0,0.0
+bell_pepper_bacterial_spot_Google_0311.jpg,Training,bacterialspot,bacterialspot,1.0,True,1.0,0.0
+bell_pepper_bacterial_spot_Bing_0144.jpg,Training,bacterialspot,healthy,0.6227,True,0.3773,0.6227
+bell_pepper_bacterial_spot_Bing_0113.jpg,Training,bacterialspot,bacterialspot,0.7528,True,0.7528,0.2472
+bell_pepper_bacterial_spot_Bing_0062.jpg,Training,bacterialspot,bacterialspot,0.7422,True,0.7422,0.2578
+bell_pepper_bacterial_spot_Bing_0063.jpg,Training,bacterialspot,bacterialspot,0.9984,True,0.9984,0.0016
+bell_pepper_bacterial_spot_Bing_0084.jpg,Training,bacterialspot,bacterialspot,0.8259,True,0.8259,0.1741
+bell_pepper_bacterial_spot_Bing_0045.jpg,Training,bacterialspot,bacterialspot,0.8677,True,0.8677,0.1323

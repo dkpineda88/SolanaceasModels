@@ -1,0 +1,19 @@
+{
+  "crop": "bellpepper",
+  "status": "OK",
+  "strategy": "saved_model",
+  "tflite": "D:/Proyectos/Solanaceas Modelos/ExperimentoB\\B_pool_2026\\resultados_bellpepper\\bellpepper_B_float32.tflite",
+  "size_MiB": 9.876,
+  "size_MB": 10.356,
+  "preproc": "mobilenet",
+  "tf_version": "2.16.1",
+  "n_verify": 20,
+  "max_abs_diff": {
+    "mask_out": 1.4781951904296875e-05,
+    "class_out": 9.022187441587448e-09
+  },
+  "class_agreement_pct": 100.0,
+  "mask_pixel_agreement_pct": 100.0,
+  "pc_median_ms": 50.99,
+  "passed": true
+}
