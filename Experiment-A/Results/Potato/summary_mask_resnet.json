@@ -1,0 +1,11 @@
+{
+  "arch": "mask_resnet",
+  "n_test": 109,
+  "accuracy": 0.981651376146789,
+  "recall_weighted": 0.981651376146789,
+  "f1_weighted": 0.9808154943934759,
+  "miou_test": 0.6413860321044922,
+  "seg_acc_test": 0.8303835988044739,
+  "n_independent": 64,
+  "accuracy_independent": 1.0
+}
